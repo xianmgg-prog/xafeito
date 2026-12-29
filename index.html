@@ -27,6 +27,7 @@
       <a href="#prueba">Pruébalo</a>
       <a href="#calcula">Calcula</a>
       <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
       <a href="#formacion">Formación</a>
       <a href="#dudas">Dudas</a>
       <a class="boton" href="#contacto">Contacta con nosotros</a>
@@ -188,7 +189,7 @@
 <label><span>Parte que se libera, ya revisado</span><output id="o-parte"></output><input type="range" id="s-parte" min="10" max="90" step="5" value="50" data-u="%"></label>
 <label><span>Valor de una hora</span><output id="o-valor"></output><input type="range" id="s-valor" min="10" max="60" step="1" value="20" data-u="€"></label>
 <label><span>Cuota mensual</span><output id="o-cuota"></output><input type="range" id="s-cuota" min="0" max="200" step="5" value="30" data-u="€"></label>
-<label><span>Puesta en marcha</span><output id="o-alta"></output><input type="range" id="s-alta" min="0" max="4000" step="50" value="600" data-u="€"></label>
+<label><span>Puesta en marcha</span><output id="o-alta"></output><input type="range" id="s-alta" min="0" max="10000" step="50" value="600" data-u="€"></label>
         </div>
         <p class="acciones"><button type="button" class="enlace" id="no-compensa">Ver un caso que no compensa</button></p>
         <p class="letra-pequena">Los valores de partida son un ejemplo inventado, no nuestros precios. El tiempo liberado solo vale si lo dedicas a otra cosa.</p>
@@ -219,6 +220,34 @@
       <div><p class="entrada">Un taller práctico de tres horas para usar la IA en el trabajo de cada día y darse cuenta de cuándo se equivoca.</p><p class="acciones"><a class="boton" href="#formacion">Probar un ejercicio</a></p></div>
       <ul class="lista"><li>En vuestra oficina, en la provincia de Ourense</li><li>Hasta 12 personas por sesión</li><li>Sin saber de informática</li></ul>
     </div></details>
+    </div>
+  </div>
+</section>
+
+<section class="amarillo" id="precios">
+  <div class="ancho">
+    <h2>Los precios, hora a hora</h2>
+    <p class="entrada">Elige un proyecto y cambia las horas. Puedes parar al acabar cualquier fase y pagas solo las hechas.</p>
+    <fieldset class="p-proyectos"><legend>¿Qué necesitas?</legend>
+      <label><input type="radio" name="proyecto" value="tareas" checked><span><b>Automatizar una tarea</b><strong>80 €/h</strong>53 horas, 4.240 €</span></label>
+      <label><input type="radio" name="proyecto" value="redes"><span><b>Llevar tus redes</b><strong>70 €/h</strong>32 horas, 2.240 €</span></label>
+      <label><input type="radio" name="proyecto" value="web"><span><b>Crear tu web</b><strong>75 €/h</strong>27 horas, 2.025 €</span></label>
+    </fieldset>
+    <div class="p-rejilla">
+      <div class="p-panel"><p id="p-caso"></p><ol class="p-fases" id="p-fases"></ol><button type="button" class="enlace" id="p-volver">Volver a las horas del ejemplo</button><p class="p-flota" aria-hidden="true"><span>Total sin IVA</span><strong id="p-flota"></strong></p></div>
+      <div class="albaran">
+        <h3 id="p-nombre">Automatizar una tarea</h3>
+        <table aria-label="Horas y precio de cada fase, sin IVA"><tbody id="p-lineas"></tbody></table>
+        <div class="p-palotes" id="p-palotes" aria-hidden="true"></div>
+        <div aria-live="polite"><p class="p-total"><span id="p-horas"></span><strong id="p-total">4.240 €</strong></p><p>Sin IVA. <span id="p-iva"></span></p></div>
+        <p class="acciones"><a class="boton" href="#contacto" id="p-pedir">Pedir este presupuesto</a></p>
+        <p class="letra-pequena" id="p-sigue"></p>
+      </div>
+    </div>
+    <div class="p-notas">
+      <div><h3>Es una orientación</h3><p>Las horas son una estimación para un trabajo pequeño. Tras hablar contigo te damos un precio cerrado por fase.</p></div>
+      <div><h3>Lo que va aparte</h3><p>Licencias, dominio, alojamiento, anuncios y viajes: 0,26 € por kilómetro y 30 € por hora de viaje.</p></div>
+      <div><h3>Los fallos nuestros no se cobran</h3><p>Si algo entregado no hace lo acordado, lo arreglamos sin coste.</p></div>
     </div>
   </div>
 </section>
@@ -313,7 +342,7 @@
   <div class="ancho dos dudas">
     <h2>Dudas habituales</h2>
     <div>
-<details><summary>¿Cuánto cuesta?</summary><div><p>Depende de la tarea. La primera conversación es gratis y, antes de empezar una prueba, te damos un precio cerrado. En la cuenta incluimos la puesta en marcha, la cuota de las herramientas y el tiempo de revisar, para que veas si compensa.</p></div></details>
+<details><summary>¿Cuánto cuesta?</summary><div><p>Trabajamos a 80 € la hora en automatización, 75 € en webs y 70 € en redes, sin IVA. En <a href="#precios">los precios</a> puedes calcular tu proyecto. La primera conversación es gratis y, antes de empezar cada fase, te damos un precio cerrado. En la cuenta incluimos la puesta en marcha, la cuota de las herramientas y el tiempo de revisar, para que veas si compensa.</p></div></details>
 <details><summary>¿Y si la IA se equivoca?</summary><div><p>Se equivoca. Por eso prepara y no decide: una persona de tu equipo revisa el resultado antes de enviarlo, pagarlo o publicarlo.</p></div></details>
 <details><summary>¿Qué pasa con los datos de mis clientes?</summary><div><p>Antes de usar un dato comprobamos que se puede usar, y lo dejamos por escrito contigo. Si la tarea incluye datos delicados, como los de salud, no empezamos por ahí: primero hay que consultar a un jurista.</p></div></details>
 <details><summary>¿Tengo que cambiar de programa?</summary><div><p>No es el punto de partida. Miramos primero lo que ya usas: el correo, las hojas de cálculo y tu programa de gestión.</p></div></details>
@@ -363,6 +392,6 @@
   <p class="ancho nota-pie">Versión de muestra con nombre provisional. Esta web no usa cookies ni rastrea a quien la visita.</p>
   <p class="nombre-gigante" aria-hidden="true">xafeito</p>
 </footer>
-<script src="web.js"></script><script src="lector.js"></script><script src="portada.js"></script>
+<script src="web.js"></script><script src="lector.js"></script><script src="portada.js"></script><script src="precios.js"></script>
 </body>
 </html>
