@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xafeito | Lo que repites cada semana, ya hecho</title>
+<meta name="description" content="Encontramos la tarea que más se repite en tu empresa y la automatizamos contigo. Medimos antes y después. Ourense y resto de Galicia.">
+<!-- Versión de muestra con nombre provisional: no debe salir en buscadores -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffc2d4">
+<meta property="og:title" content="Xafeito | Lo que repites cada semana, ya hecho">
+<meta property="og:description" content="Encontramos la tarea que más se repite en tu empresa y la automatizamos contigo. Medimos antes y después. Ourense y resto de Galicia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("calma")</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho barra">
+    <a class="marca" href="#inicio" aria-label="Xafeito, inicio"><svg class="palotes" viewBox="0 0 44 40" aria-hidden="true"><path d="M9 5L8 35M17 4l.5 31M26 5l-1 30M34 4l.6 31"/><path class="quinta" d="M2 29L42 10"/></svg><span>xafeito</span></a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#prueba">Pruébalo</a>
+      <a href="#calcula">Calcula</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#formacion">Formación</a>
+      <a href="#dudas">Dudas</a>
+      <a class="boton" href="#contacto">Contacta con nosotros</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<section id="inicio" class="rosa portada">
+  <div class="ancho portada-rejilla">
+    <div class="portada-texto">
+      <h1>Lo que repites cada semana, ya hecho.</h1>
+      <p class="entrada">Automatizamos tareas y redes de pymes de Galicia con inteligencia artificial. Siempre revisa una persona.</p>
+      <p class="acciones"><a class="boton" href="#prueba">Probar con un texto</a> <a class="enlace" href="#contacto">Cuéntanos tu tarea</a></p>
+    </div>
+    <div class="mesa" id="mesa">
+      <p class="mesa-guia">¿Qué te quitarías de encima? Séllalo.</p>
+      <div class="mesa-papeles">
+      <button type="button" class="papelito b" aria-pressed="false" data-tarea="Reclamar facturas que faltan" style="--x:2%;--y:1%;--r:-5deg;--n:0"><span class="p-cab">Pendiente</span><span class="mano">Reclamar facturas que faltan</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      <button type="button" class="papelito a" aria-pressed="false" data-tarea="Pasar albaranes a mano" style="--x:52%;--y:4%;--r:4deg;--n:1"><span class="p-cab">Pendiente</span><span class="mano">Pasar albaranes a mano</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      <button type="button" class="papelito a" aria-pressed="false" data-tarea="Contestar lo mismo otra vez" style="--x:5%;--y:34%;--r:3deg;--n:2"><span class="p-cab">Pendiente</span><span class="mano">Contestar lo mismo otra vez</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      <button type="button" class="papelito b" aria-pressed="false" data-tarea="Confirmar reservas" style="--x:54%;--y:37%;--r:-4deg;--n:3"><span class="p-cab">Pendiente</span><span class="mano">Confirmar reservas</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      <button type="button" class="papelito a" aria-pressed="false" data-tarea="Buscar aquel correo" style="--x:0%;--y:66%;--r:-3deg;--n:4"><span class="p-cab">Pendiente</span><span class="mano">Buscar aquel correo</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      <button type="button" class="papelito b" aria-pressed="false" data-tarea="Pensar qué publicar hoy" style="--x:49%;--y:69%;--r:5deg;--n:5"><span class="p-cab">Pendiente</span><span class="mano">Pensar qué publicar hoy</span><span class="sello" aria-hidden="true">Xa feito</span></button>
+      </div>
+      <p class="mesa-cuenta"><strong id="mesa-cuenta" role="status">0 de 6 selladas</strong> <a href="#contacto" id="mesa-contar" hidden>Contárnoslo</a> <button type="button" class="enlace" id="mesa-otra" hidden>Empezar otra vez</button></p>
+    </div>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" class="oculto"><filter id="tinta"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 5.6"/><feComposite in="SourceGraphic" operator="in"/></filter></svg>
+</section>
+
+<section class="boli" id="cambio">
+  <div class="ancho">
+    <h2>La tarea no desaparece. Tú dejas de hacerla.</h2>
+    <button type="button" class="palanca" id="palanca" role="switch" aria-checked="false"><span>Como hoy</span><i aria-hidden="true"></i><span>Ya preparada</span></button>
+    <ul class="hojas" id="hojas">
+      <li><div class="hoja-gira"><div class="cara hoy"><h3>El albarán</h3><p>Lo buscas en tres correos</p></div><div class="cara luego"><h3>El albarán</h3><p>Está leído y en su fila</p><span class="sello" aria-hidden="true">Xa feito</span></div></div></li>
+      <li><div class="hoja-gira"><div class="cara hoy"><h3>Los papeles</h3><p>Los reclamas uno a uno</p></div><div class="cara luego"><h3>Los papeles</h3><p>El aviso ya está escrito</p><span class="sello" aria-hidden="true">Xa feito</span></div></div></li>
+      <li><div class="hoja-gira"><div class="cara hoy"><h3>Las cifras</h3><p>Las copias a mano</p></div><div class="cara luego"><h3>Las cifras</h3><p>Miras solo las que no cuadran</p><span class="sello" aria-hidden="true">Xa feito</span></div></div></li>
+      <li><div class="hoja-gira"><div class="cara hoy"><h3>La pregunta de siempre</h3><p>La contestas diez veces</p></div><div class="cara luego"><h3>La pregunta de siempre</h3><p>Lees la respuesta y la apruebas</p><span class="sello" aria-hidden="true">Xa feito</span></div></div></li>
+      <li><div class="hoja-gira"><div class="cara hoy"><h3>Las redes</h3><p>Publicas si te acuerdas</p></div><div class="cara luego"><h3>Las redes</h3><p>El mes está en el calendario</p><span class="sello" aria-hidden="true">Xa feito</span></div></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="claro" id="prueba">
+  <div class="ancho" id="lector">
+    <h2>Escribe un mensaje y mira cómo lo lee</h2>
+    <p class="entrada">Elige un ejemplo o pega un texto inventado. Cambia una cifra y todo se recalcula.</p>
+    <div class="ejemplos" role="group" aria-label="Ejemplos">
+      <button type="button" data-ejemplo="albaran">Un albarán</button><button type="button" data-ejemplo="reserva">Una reserva</button><button type="button" data-ejemplo="factura">Una factura</button><button type="button" data-ejemplo="duda">Una pregunta</button><button type="button" data-ejemplo="raro">Algo confuso</button>
+    </div>
+    <div class="lector">
+      <div class="lector-paso">
+        <h3>Llega</h3>
+        <div class="lector-caja"><div class="lector-marcas" aria-hidden="true"></div><textarea aria-label="Mensaje para leer" spellcheck="false" maxlength="600"></textarea></div>
+      </div>
+      <div class="lector-paso">
+        <h3>Se ordena</h3>
+        <ul class="ficha"></ul>
+      </div>
+      <div class="lector-paso borrador">
+        <h3 id="lector-que" aria-live="polite"></h3>
+        <pre id="lector-borrador"></pre>
+        <div class="lector-mandos"><button type="button" class="boton oscuro" id="aprobar">Dar el visto bueno</button><button type="button" class="enlace" id="descartar">Descartar</button></div>
+        <svg class="rubrica" viewBox="0 0 220 60" aria-hidden="true"><path pathLength="1" d="M10 44c10-22 20-34 24-30s-10 30-6 30 12-22 16-20-4 18 0 18 10-16 14-14-2 14 2 14 10-12 14-10 0 10 6 9c30-4 60-8 120-8"/></svg>
+        <p id="lector-decision" role="status"></p>
+      </div>
+    </div>
+    <p class="letra-pequena lector-nota"><span id="lector-tiempo"></span> Esta demostración funciona con reglas programadas. Para textos más libres se añade inteligencia artificial, con la misma revisión al final.</p>
+  </div>
+</section>
+<section class="amarillo" id="ejemplos">
+  <div class="ancho">
+    <h2>Ahora, en un negocio como el tuyo</h2>
+    <p class="entrada">Tres herramientas de muestra que puedes usar de principio a fin. Las empresas son inventadas.</p>
+    <div class="ejemplos-sector">
+      <a class="ejemplo" href="ejemplo-asesoria.html">
+        <span class="ejemplo-vista" aria-hidden="true"><iframe src="ejemplo-asesoria.html" loading="lazy" tabindex="-1" title=""></iframe></span>
+        <span class="ejemplo-sector">Asesoría</span>
+        <strong>Trimestre al día</strong>
+        <span>Quién no ha enviado los papeles, y el recordatorio ya escrito.</span>
+        <span class="ejemplo-abrir">Probar este ejemplo</span>
+      </a>
+      <a class="ejemplo" href="ejemplo-restaurante.html">
+        <span class="ejemplo-vista" aria-hidden="true"><iframe src="ejemplo-restaurante.html" loading="lazy" tabindex="-1" title=""></iframe></span>
+        <span class="ejemplo-sector">Restaurante</span>
+        <strong>Reserva preparada</strong>
+        <span>El mensaje de un cliente pasa a la hoja de sala, y avisa si hay una alergia.</span>
+        <span class="ejemplo-abrir">Probar este ejemplo</span>
+      </a>
+      <a class="ejemplo" href="ejemplo-almacen.html">
+        <span class="ejemplo-vista" aria-hidden="true"><iframe src="ejemplo-almacen.html" loading="lazy" tabindex="-1" title=""></iframe></span>
+        <span class="ejemplo-sector">Almacén</span>
+        <strong>Recepción sin discrepancias</strong>
+        <span>Pedido, albarán y recuento. Si algo no cuadra, salta el aviso.</span>
+        <span class="ejemplo-abrir">Probar este ejemplo</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="boli" id="calcula">
+  <div class="ancho">
+    <h2>¿Merece la pena automatizar tu tarea?</h2>
+    <p class="entrada">Cuenta, contesta cinco preguntas y te decimos si tiene sentido. También si no lo tiene.</p>
+    <div class="diagnostico">
+      <div class="papel panel" id="diagnostico">
+        <ol class="migas" aria-label="Pasos del diagnóstico"><li aria-current="step">Cuenta</li><li>Contesta</li><li>Resultado</li></ol>
+        <form class="hoja paso-d" id="hoja">
+          <h3 tabindex="-1">Tu semana</h3>
+          <p>Cambia las tareas por las tuyas y pon un palito por cada vez que las haces.</p>
+          <ul>
+<li class="fila" data-veces="13">
+  <input class="tarea" type="text" value="Reclamar facturas" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="6" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li><li class="fila" data-veces="10">
+  <input class="tarea" type="text" value="Contestar lo mismo" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="4" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li><li class="fila" data-veces="4">
+  <input class="tarea" type="text" value="Pasar albaranes" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="5" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li>
+          </ul>
+          <div class="resultado" aria-live="polite"><p id="res-tarea"></p><p id="res-horas"></p></div>
+          <button type="submit" class="boton oscuro">Seguir con esta tarea</button>
+        </form>
+        <form class="paso-d" id="preguntas" hidden>
+          <h3 tabindex="-1">Cinco preguntas sobre <span id="p-tarea">tu tarea</span></h3>
+<fieldset><legend>¿Se repite todas las semanas?</legend><label><input type="radio" name="p1" value="si"><span>Sí</span></label><label><input type="radio" name="p1" value="no"><span>No</span></label></fieldset>
+<fieldset><legend>¿Sigue casi siempre los mismos pasos?</legend><label><input type="radio" name="p2" value="si"><span>Sí</span></label><label><input type="radio" name="p2" value="no"><span>No</span></label></fieldset>
+<fieldset><legend>¿La información ya está en un correo, un PDF o una hoja de cálculo?</legend><label><input type="radio" name="p3" value="si"><span>Sí</span></label><label><input type="radio" name="p3" value="no"><span>No</span></label></fieldset>
+<fieldset><legend>¿Puede alguien revisar el resultado antes de darlo por bueno?</legend><label><input type="radio" name="p4" value="si"><span>Sí</span></label><label><input type="radio" name="p4" value="no"><span>No</span></label></fieldset>
+<fieldset><legend>¿Se puede hacer sin datos delicados, como los de salud?</legend><label><input type="radio" name="p5" value="si"><span>Sí</span></label><label><input type="radio" name="p5" value="no"><span>No</span></label></fieldset>
+          <p class="error" id="p-error" role="alert"></p>
+          <p class="acciones"><button type="submit" class="boton oscuro">Ver el resultado</button><button type="button" class="enlace" id="atras">Volver</button></p>
+        </form>
+        <div class="paso-d" id="veredicto" hidden>
+          <h3 tabindex="-1" id="v-titulo"></h3>
+          <p class="mano" id="v-horas"></p>
+          <p id="v-texto"></p>
+          <p class="acciones"><a class="boton oscuro" href="#contacto" id="v-contar">Contaros esta tarea</a><button type="button" class="enlace" id="repetir">Empezar otra vez</button></p>
+        </div>
+      </div>
+      <div class="cuentas" id="cuentas">
+        <h3>Las cuentas, a la vista</h3>
+        <p>Mueve los valores. El gráfico suma dos años de tiempo liberado y resta lo que cuesta.</p>
+        <svg id="grafico" viewBox="0 0 520 260" role="img" aria-labelledby="g-resumen"></svg>
+        <p id="g-resumen" class="g-resumen" aria-live="polite"></p>
+        <div class="mandos-g">
+<label><span>Horas al mes que ocupa hoy</span><output id="o-horas"></output><input type="range" id="s-horas" min="1" max="60" step="1" value="8" data-u="h"></label>
+<label><span>Parte que se libera, ya revisado</span><output id="o-parte"></output><input type="range" id="s-parte" min="10" max="90" step="5" value="50" data-u="%"></label>
+<label><span>Valor de una hora</span><output id="o-valor"></output><input type="range" id="s-valor" min="10" max="60" step="1" value="20" data-u="€"></label>
+<label><span>Cuota mensual</span><output id="o-cuota"></output><input type="range" id="s-cuota" min="0" max="200" step="5" value="30" data-u="€"></label>
+<label><span>Puesta en marcha</span><output id="o-alta"></output><input type="range" id="s-alta" min="0" max="4000" step="50" value="600" data-u="€"></label>
+        </div>
+        <p class="acciones"><button type="button" class="enlace" id="no-compensa">Ver un caso que no compensa</button></p>
+        <p class="letra-pequena">Los valores de partida son un ejemplo inventado, no nuestros precios. El tiempo liberado solo vale si lo dedicas a otra cosa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="claro" id="servicios">
+  <div class="ancho">
+    <h2>Qué hacemos</h2>
+    <div class="servicios">
+    <details open><summary><h3>Automatizar tareas</h3></summary><div class="s-dentro s-dos">
+      <div><p class="entrada">Miramos cómo trabajas, elegimos contigo una tarea y la dejamos preparada para que tu equipo solo tenga que revisarla.</p><p class="acciones"><a class="boton" href="#prueba">Ver cómo lee un mensaje</a></p></div>
+      <ul class="lista"><li>Reclamar documentos y facturas que faltan</li><li>Pasar facturas, albaranes o partes a un registro</li><li>Comparar pedidos, albaranes y presupuestos</li><li>Confirmar citas y reservas</li><li>Preparar respuestas a las preguntas de siempre</li></ul>
+    </div></details>
+    <details><summary><h3>Crear tu web o tu tienda</h3></summary><div class="s-dentro s-dos">
+      <div><p class="entrada">Una web propia, pensada para lo que vendes. Te la enseñamos funcionando antes de que decidas.</p>
+      <ul class="lista"><li>Webs que explican qué haces y cómo contactar</li><li>Tiendas preparadas para conectar con Shopify</li><li>Partes para tocar y probar, no solo para leer</li><li>Hechas para verse bien en el móvil</li></ul></div>
+      <a class="caso" href="https://xianmgg-prog.github.io/calcetines-galicia/" target="_blank" rel="noopener"><img src="web-oureka.jpg" width="1200" height="624" loading="lazy" alt="Portada de la tienda de Oureka: un calcetín verde y dorado con dibujos gallegos"><span><strong>Oureka, calcetines con historias de Galicia</strong>Propuesta de tienda, con precios y dibujos de ejemplo. <u>Entrar en la tienda</u></span></a>
+    </div></details>
+    <details><summary><h3>Llevar tus redes</h3></summary><div class="s-dentro">
+      <div class="s-dos"><p class="entrada">Preparamos contigo el mes de publicaciones: qué contar, a quién y cada cuánto. No sale nada que no hayas leído.</p>
+      <ul class="lista"><li>Ideas a partir de lo que ya haces cada día</li><li>Calendario con días fijos</li><li>Borradores en el tono de tu empresa</li><li>Adaptación de cada pieza a cada red</li><li>Lectura de los datos del mes</li></ul></div>
+      <div class="reels"><figure><video controls preload="none" playsinline poster="muestra-guedella.jpg" width="360" height="640"><source src="muestra-guedella.mp4" type="video/mp4"></video><figcaption>Guedella, una peluquería</figcaption></figure><figure><video controls preload="none" playsinline poster="muestra-cinco-cousas.jpg" width="360" height="640"><source src="muestra-cinco-cousas.mp4" type="video/mp4"></video><figcaption>Cinco Cousas, un restaurante</figcaption></figure><figure><video controls preload="none" playsinline poster="muestra-riquina.jpg" width="360" height="640"><source src="muestra-riquina.mp4" type="video/mp4"></video><figcaption>Riquiña, alojamientos turísticos</figcaption></figure><figure><video controls preload="none" playsinline poster="muestra-riquina-estancias.jpg" width="360" height="640"><source src="muestra-riquina-estancias.mp4" type="video/mp4"></video><figcaption>Riquiña Celanova, en 3D</figcaption></figure></div>
+      <p class="letra-pequena">Riquiña es un alojamiento real de Celanova. Guedella y Cinco Cousas son inventados.</p>
+    </div></details>
+    <details><summary><h3>Formar a tu equipo</h3></summary><div class="s-dentro s-dos">
+      <div><p class="entrada">Un taller práctico de tres horas para usar la IA en el trabajo de cada día y darse cuenta de cuándo se equivoca.</p><p class="acciones"><a class="boton" href="#formacion">Probar un ejercicio</a></p></div>
+      <ul class="lista"><li>En vuestra oficina, en la provincia de Ourense</li><li>Hasta 12 personas por sesión</li><li>Sin saber de informática</li></ul>
+    </div></details>
+    </div>
+  </div>
+</section>
+
+<section class="rosa" id="formacion">
+  <div class="ancho">
+    <h2>La IA se equivoca. ¿Lo ve tu equipo?</h2>
+    <p class="entrada">Un taller práctico de tres horas para usar la IA en el trabajo de cada día y darse cuenta de cuándo se equivoca.</p>
+    <div class="taller">
+      <form class="papel" id="reto">
+        <h3>¿Pillas lo que se le ha escapado?</h3>
+        <p class="reto-ia">Respuesta de la IA: «He revisado las cuatro facturas. Todas son correctas».</p>
+        <p>No es verdad. Marca las que no pasarías.</p>
+        <div class="facturas">
+          <label class="factura"><input type="checkbox" value="0"><span class="factura-hoja"><b>F-210, Papelería</b><span>Base <i>100,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>21,00 €</i></span><span class="factura-total">Total <i>121,00 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="1"><span class="factura-hoja"><b>L-38, Limpiezas</b><span>Base <i>250,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>52,50 €</i></span><span class="factura-total">Total <i>320,50 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="2"><span class="factura-hoja"><b>T-14, Taller</b><span>Base <i>80,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>16,80 €</i></span><span class="factura-total">Total <i>96,80 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="3"><span class="factura-hoja"><b>F-210, Papelería</b><span>Base <i>100,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>21,00 €</i></span><span class="factura-total">Total <i>121,00 €</i></span></span></label>
+        </div>
+        <button type="submit" class="boton oscuro">Comprobar</button>
+        <p id="reto-res" role="status"></p>
+        <p class="letra-pequena">Ejemplo inventado. En el taller se practica así, también con datos inventados.</p>
+      </form>
+      <div>
+        <h3>Las tres horas</h3>
+        <ol class="programa">
+          <li style="--m:30"><b>30 min</b><span>Qué hace bien la IA, qué hace mal y qué datos no se le dan</span></li>
+          <li style="--m:50"><b>50 min</b><span>Facturas: pasarlas a una tabla y encontrar los errores</span></li>
+          <li style="--m:15"><b>15 min</b><span>Descanso</span></li>
+          <li style="--m:35"><b>35 min</b><span>Correos: responder sin inventar plazos ni importes</span></li>
+          <li style="--m:30"><b>30 min</b><span>Consultas: comprobar la respuesta en la fuente oficial</span></li>
+          <li style="--m:20"><b>20 min</b><span>Elegir vuestra primera tarea y acordar las normas de uso</span></li>
+        </ol>
+        <h3>Lo que os queda</h3>
+        <ul class="lista">
+          <li>Un cuaderno con los ejercicios y las instrucciones para copiar</li>
+          <li>Una hoja de normas de uso de la IA para adaptar</li>
+          <li>Una tarea elegida para empezar y quién la revisará</li>
+        </ul>
+      </div>
+    </div>
+    <p class="acciones taller-pie"><a class="boton" href="#contacto" id="pedir-formacion">Pedir la formación</a> <span>En vuestra oficina, en la provincia de Ourense. Hasta 12 personas por sesión, sin saber de informática.</span></p>
+  </div>
+</section>
+<section class="amarillo" id="metodo"><div class="ancho"><h2>Empezamos por una sola tarea</h2><ol class="etapas"><li><svg class="palotes" viewBox="0 0 44 40" aria-hidden="true"><path d="M9 5L8 35"/></svg><h3>Hablamos</h3><p>30 minutos, gratis. Miramos una tarea real y te decimos si tiene sentido seguir.</p></li><li><svg class="palotes" viewBox="0 0 44 40" aria-hidden="true"><path d="M9 5L8 35M17 4l.5 31"/></svg><h3>Medimos</h3><p>Cuánto tiempo te lleva hoy, qué cuesta y qué riesgos tiene. El informe te sirve aunque no sigas.</p></li><li><svg class="palotes" viewBox="0 0 44 40" aria-hidden="true"><path d="M9 5L8 35M17 4l.5 31M26 5l-1 30"/></svg><h3>Probamos</h3><p>De cuatro a seis semanas, sin quitarte tu forma de trabajar y con tu equipo formado. El precio se cierra antes de empezar.</p></li><li><svg class="palotes" viewBox="0 0 44 40" aria-hidden="true"><path d="M9 5L8 35M17 4l.5 31M26 5l-1 30M34 4l.6 31"/></svg><h3>Volvemos a medir</h3><p>Decides con los números delante. Si no te compensa, te lo decimos y paramos.</p></li></ol></div></section>
+
+<section class="claro">
+  <div class="ancho dos">
+    <div>
+      <h2>La última palabra es de tu equipo</h2>
+      <p class="entrada">La inteligencia artificial lee, ordena y prepara. También se equivoca, y por eso revisa una persona.</p>
+    </div>
+    <div>
+      <h3>Lo que no hacemos</h3>
+      <ul class="lista noes">
+        <li>Enviar, pagar o publicar algo sin que alguien lo apruebe</li>
+        <li>Seleccionar o evaluar personal, ni decidir sobre personas</li>
+        <li>Usar un dato sin comprobar antes que se puede usar</li>
+        <li>Prometerte un porcentaje de ahorro antes de medir</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="rosa" id="regalo">
+  <div class="ancho">
+    <h2>Llévate esta hoja para tus clientes</h2>
+    <p class="entrada">Pruébala: marca lo que ha llegado y el correo se escribe solo. El cliente es inventado.</p>
+    <div class="demo">
+      <div class="papel">
+        <h3>Documentos de Taller Inventado</h3>
+        <ul class="documentos" id="documentos">
+<li><label><input type="checkbox" value="Facturas emitidas" checked><span>Facturas emitidas</span></label></li>
+<li><label><input type="checkbox" value="Facturas recibidas"><span>Facturas recibidas</span></label></li>
+<li><label><input type="checkbox" value="Extracto del banco"><span>Extracto del banco</span></label></li>
+<li><label><input type="checkbox" value="Recibo del alquiler" checked><span>Recibo del alquiler</span></label></li>
+<li><label><input type="checkbox" value="Tickets de gastos"><span>Tickets de gastos</span></label></li>
+<li><label><input type="checkbox" value="Recibo del seguro" checked><span>Recibo del seguro</span></label></li>
+        </ul>
+        <p class="mano" id="falta" aria-live="polite"></p>
+      </div>
+      <div class="papel correo">
+        <h3>Aviso preparado</h3>
+        <pre id="correo"></pre>
+        <button type="button" class="boton oscuro" id="copiar-correo">Copiar el correo</button>
+        <span class="estado" role="status"></span>
+      </div>
+    </div>
+    <p class="acciones regalo-pie"><a class="boton" href="que-documentos-faltan.xlsx" download>Descargar el Excel gratis</a> <span>Sin macros y sin inteligencia artificial. Lo que apuntes se queda en tu ordenador.</span></p>
+  </div>
+</section>
+<section class="claro" id="dudas">
+  <div class="ancho dos dudas">
+    <h2>Dudas habituales</h2>
+    <div>
+<details><summary>¿Cuánto cuesta?</summary><div><p>Depende de la tarea. La primera conversación es gratis y, antes de empezar una prueba, te damos un precio cerrado. En la cuenta incluimos la puesta en marcha, la cuota de las herramientas y el tiempo de revisar, para que veas si compensa.</p></div></details>
+<details><summary>¿Y si la IA se equivoca?</summary><div><p>Se equivoca. Por eso prepara y no decide: una persona de tu equipo revisa el resultado antes de enviarlo, pagarlo o publicarlo.</p></div></details>
+<details><summary>¿Qué pasa con los datos de mis clientes?</summary><div><p>Antes de usar un dato comprobamos que se puede usar, y lo dejamos por escrito contigo. Si la tarea incluye datos delicados, como los de salud, no empezamos por ahí: primero hay que consultar a un jurista.</p></div></details>
+<details><summary>¿Tengo que cambiar de programa?</summary><div><p>No es el punto de partida. Miramos primero lo que ya usas: el correo, las hojas de cálculo y tu programa de gestión.</p></div></details>
+<details><summary>¿Cuándo no compensa automatizar?</summary><div><p>Cuando la tarea sale pocas veces al mes, cambia cada vez o nadie puede comprobar el resultado. A veces basta con una plantilla.</p></div></details>
+<details><summary>¿Trabajáis fuera de Ourense?</summary><div><p>Empezamos por la provincia de Ourense. En el resto de Galicia lo vemos caso a caso.</p></div></details>
+    </div>
+  </div>
+</section>
+<section class="amarillo" id="contacto">
+  <div class="ancho dos">
+    <div>
+      <h2>Contacta con nosotros</h2>
+      <p class="entrada">Cuéntanos qué tarea te quitarías de encima. Te diremos si se puede automatizar, si te compensa o si lo resuelves con una plantilla.</p>
+      <p class="mail"><a href="mailto:urdalia71@gmail.com">urdalia71@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">También en Instagram, @urdalia_consultoria</a></p>
+    </div>
+    <form class="papel formulario" id="formulario" novalidate>
+      <label for="f-tarea">¿Qué tarea se repite o qué necesitas?</label>
+      <textarea id="f-tarea" rows="3" required aria-describedby="f-error"></textarea>
+      <p class="error" id="f-error" role="alert"></p>
+      <label for="f-veces">¿Cuántas veces por semana?</label>
+      <input id="f-veces" type="text" maxlength="60">
+      <label for="f-contacto">¿Cómo te contestamos?</label>
+      <input id="f-contacto" type="text" maxlength="120" placeholder="Correo o teléfono" autocomplete="email">
+      <button class="boton oscuro" type="submit">Preparar el correo</button>
+      <div class="salida" id="salida" hidden>
+        <p>Se abrirá tu programa de correo con el mensaje escrito. Falta que lo envíes tú. ¿No se ha abierto?</p>
+        <p class="acciones"><a class="enlace" id="gmail" target="_blank" rel="noopener" href="#">Abrirlo en Gmail</a> <button type="button" class="enlace" id="copiar-mensaje">Copiar el mensaje</button> <span class="estado" role="status"></span></p>
+        <p>Mientras te contestamos, <a href="newsletter.html">lee el primer número de nuestra newsletter</a>.</p>
+      </div>
+      <p class="letra-pequena">No incluyas datos de tus clientes. Esta web no guarda lo que escribes. <a href="privacidad.html">Cómo tratamos tu correo</a>.</p>
+    </form>
+  </div>
+</section>
+<section class="boli cierre"><div class="ancho dos">
+  <div><h2>Una tarea menos, en tres minutos</h2><p class="entrada">Un correo corto con una idea para probar esa misma semana.</p><p class="acciones"><a class="boton" href="newsletter.html">Leer la newsletter</a> <a class="enlace" href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">Seguirnos en Instagram</a></p></div>
+  <div><h3>¿Qué significa Xafeito?</h3><p>«Xa feito» es «ya hecho» en gallego. Es lo que queremos que digas de esa tarea que hoy vuelve cada semana.</p></div>
+</div></section>
+
+</main>
+<footer class="pie">
+  <div class="ancho pie-rejilla">
+    <p>Automatización de procesos, webs y redes para pymes. Ourense, Galicia.</p>
+    <ul><li><a href="mailto:urdalia71@gmail.com">urdalia71@gmail.com</a></li><li><a href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">Instagram: @urdalia_consultoria</a></li><li><a href="newsletter.html">Newsletter</a></li></ul>
+    <ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li></ul>
+  </div>
+  <p class="ancho nota-pie">Versión de muestra con nombre provisional. Esta web no usa cookies ni rastrea a quien la visita.</p>
+  <p class="nombre-gigante" aria-hidden="true">xafeito</p>
+</footer>
+<script src="web.js"></script><script src="lector.js"></script><script src="portada.js"></script>
+</body>
+</html>
